@@ -11,6 +11,9 @@ import { FiAlertTriangle, FiArrowUpRight, FiLock, FiX } from 'react-icons/fi';
  * @param {string} domainText   新域名显示文本
  * @param {string} goLabel      前往按钮文案
  * @param {string} footnote     底部小字
+ * @param {boolean} goDisabled  新域名是否暂不可用（如备案中）
+ * @param {string} goDisabledLabel 不可用时的按钮文案
+ * @param {string} domainNote   新域名说明文字
  */
 export default function MigrationNotice({
   badge = '站点迁移通知',
@@ -21,6 +24,9 @@ export default function MigrationNotice({
   domainText,
   goLabel = '立即前往',
   footnote = '也可以继续留在本站浏览，页面内容暂不受影响',
+  goDisabled = false,
+  goDisabledLabel = '备案中，暂不可访问',
+  domainNote = '新域名 · 支持 www 访问',
 }) {
   const [open, setOpen] = useState(true);
 
@@ -108,17 +114,26 @@ export default function MigrationNotice({
                 <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-bold">
                   <FiLock size={11} /> HTTPS
                 </span>
-                新域名 · 支持 www 访问
+                {domainNote}
               </div>
-              <a
-                href={domain}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-1.5 text-base sm:text-lg font-bold gradient-text break-all hover:opacity-80 transition-opacity duration-200"
-              >
-                {domainText}
-                <FiArrowUpRight size={18} className="text-violet-500 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              {goDisabled ? (
+                <div className="inline-flex items-center gap-1.5 text-base sm:text-lg font-bold text-neutral-400 dark:text-neutral-500 break-all">
+                  {domainText}
+                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-neutral-200/80 text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400">
+                    ICP 备案中
+                  </span>
+                </div>
+              ) : (
+                <a
+                  href={domain}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1.5 text-base sm:text-lg font-bold gradient-text break-all hover:opacity-80 transition-opacity duration-200"
+                >
+                  {domainText}
+                  <FiArrowUpRight size={18} className="text-violet-500 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+              )}
             </div>
 
             <div className="flex flex-col-reverse sm:flex-row gap-3">
@@ -128,15 +143,28 @@ export default function MigrationNotice({
               >
                 留在本站
               </button>
-              <a
-                href={domain}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary flex-1 justify-center text-sm py-3"
-              >
-                {goLabel}
-                <FiArrowUpRight size={16} />
-              </a>
+              {goDisabled ? (
+                <button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  title={goDisabledLabel}
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold bg-neutral-200/80 text-neutral-400 dark:bg-neutral-800/80 dark:text-neutral-500 cursor-not-allowed select-none"
+                >
+                  <FiLock size={15} />
+                  {goDisabledLabel}
+                </button>
+              ) : (
+                <a
+                  href={domain}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary flex-1 justify-center text-sm py-3"
+                >
+                  {goLabel}
+                  <FiArrowUpRight size={16} />
+                </a>
+              )}
             </div>
 
             {footnote && (
