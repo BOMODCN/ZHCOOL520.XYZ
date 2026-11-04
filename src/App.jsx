@@ -8,6 +8,7 @@ import Loading from './components/Loading';
 import MouseGlow from './components/MouseGlow';
 import ScrollToTopFab from './components/ScrollToTopFab';
 import LazyLoadSection from './components/LazyLoadSection';
+import MigrationNotice from './components/shared/MigrationNotice';
 
 const Hero = lazy(() => import('./components/Hero'));
 const About = lazy(() => import('./components/About'));
@@ -71,6 +72,18 @@ function AnimationFailsafe() {
 function HomePage() {
   return (
     <>
+      <MigrationNotice
+        title="本站已迁移至新域名"
+        subtitle="请尽快前往新域名访问"
+        domain="https://www.zhcool.xyz"
+        domainText="www.zhcool.xyz"
+        description={
+          <>
+            本站（zhcool520.xyz）预计将于
+            <span className="font-bold text-indigo-500 dark:text-indigo-400"> 2027 年左右关站</span>，届时将停止运行。网站内容已整体迁移至新域名，并启用 HTTPS 加密访问。
+          </>
+        }
+      />
       <Suspense fallback={<div className="min-h-screen" />}>
         <Hero />
       </Suspense>
