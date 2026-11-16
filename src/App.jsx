@@ -74,19 +74,14 @@ function HomePage() {
     <>
       <MigrationNotice
         title="本站确已开始迁移"
-        subtitle="新域名备案中，请暂时继续使用本站"
+        subtitle="请前往新域名继续访问"
         domain="https://www.zhcool.xyz"
         domainText="www.zhcool.xyz"
-        domainNote="新域名 · ICP 备案中"
-        goDisabled
-        goDisabledLabel="备案中 · 暂不可访问"
-        footnote="备案完成后将第一时间开放新域名，届时可一键跳转"
         description={
           <>
             <span className="font-bold text-neutral-800 dark:text-neutral-100">本站确实正在进行站点迁移</span>，预计将于
-            <span className="font-bold text-indigo-500 dark:text-indigo-400"> 2027 年左右关站</span>。由于新域名目前正在办理
-            <span className="font-bold"> ICP 备案</span>，工信部备案暂时无法使用，备案完成前新域名
-            <span className="font-bold">暂不可访问</span>，请继续留在本站浏览。
+            <span className="font-bold text-indigo-500 dark:text-indigo-400"> 2027 年左右关站</span>。网站内容已整体迁移至新域名
+            <span className="font-bold"> www.zhcool.xyz</span>，并已完成 ICP 备案、启用 HTTPS 加密访问。
           </>
         }
       />
