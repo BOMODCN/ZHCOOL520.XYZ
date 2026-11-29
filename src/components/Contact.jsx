@@ -12,7 +12,7 @@ const socialLinks = [
   { icon: FiGithub, label: 'GitHub', href: 'https://github.com/BOMODCN', hoverColor: 'hover:bg-neutral-800 hover:text-white', desc: '查看我的开源项目' },
   { icon: SiBilibili, label: '哔哩哔哩', href: 'https://space.bilibili.com/1414910921', hoverColor: 'hover:bg-pink-500 hover:text-white', desc: '关注我的B站动态' },
   { icon: FiMail, label: 'QQ邮箱', href: 'mailto:ZHCOOL520@qq.com', hoverColor: 'hover:bg-indigo-500 hover:text-white', desc: 'ZHCOOL520@qq.com' },
-  { icon: FiMail, label: 'Foxmail', href: 'mailto:ZHCOOL520@foxmail.com', hoverColor: 'hover:bg-sky-500 hover:text-white', desc: 'ZHCOOL520@foxmail.com' },
+  { icon: FiMail, label: 'GitHub 邮箱', href: 'mailto:BOMODCN@users.noreply.github.com', hoverColor: 'hover:bg-sky-500 hover:text-white', desc: 'BOMODCN@users.noreply.github.com' },
   { icon: FiMessageCircle, label: 'QQ群', href: 'https://qm.qq.com/q/1125585497', hoverColor: 'hover:bg-indigo-500 hover:text-white', desc: 'QQ群: 1125585497' },
 ];
 
