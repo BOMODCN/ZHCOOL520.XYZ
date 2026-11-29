@@ -8,7 +8,7 @@ export const projectsData = {
     tags: ['Kotlin', 'Android', 'Automation'],
     gradient: 'from-green-500/20 to-emerald-500/20',
     stars: 4,
-    html_url: 'https://github.com/ZHCOOL520/AUTOcall',
+    html_url: 'https://github.com/BOMODCN/AUTOcall',
     features: [
       '批量导入号码列表（CSV/TXT 支持）',
       '可配置拨号间隔和重试次数',
@@ -34,7 +34,7 @@ export const projectsData = {
     tags: ['JavaScript', 'EchoMusic', 'Plugin'],
     gradient: 'from-purple-500/20 to-pink-500/20',
     stars: 2,
-    html_url: 'https://github.com/ZHCOOL520/EchoMusicPluginst',
+    html_url: 'https://github.com/BOMODCN/EchoMusicPluginst',
     features: [
       'dynamic-island-lyric — 灵动岛歌词',
       'water-lyrics — 水波纹歌词特效',
@@ -66,7 +66,7 @@ export const projectsData = {
     tags: ['Java', 'Minecraft', 'Forge', 'GTL'],
     gradient: 'from-indigo-500/20 to-violet-500/20',
     stars: 2,
-    html_url: 'https://github.com/ZHCOOL520/GTL-Skyline-Wonders',
+    html_url: 'https://github.com/BOMODCN/GTL-Skyline-Wonders',
     features: [
       '奇观终端 + 奇观原石，右键即一键生成整座巨构建筑',
       '内置两座奇观：终焉晶面尖碑（29.5 万方块）、维度之环（40.9 万方块）',
@@ -94,7 +94,7 @@ export const projectsData = {
     tags: ['Java', 'Minecraft', 'Forge', 'MIT'],
     gradient: 'from-pink-500/20 to-rose-500/20',
     stars: 1,
-    html_url: 'https://github.com/ZHCOOL520/skylfolk',
+    html_url: 'https://github.com/BOMODCN/skylfolk',
     features: [
       '命名牌「喜欢萝莉」/ 刷怪蛋 / 指令三种方式召唤飞行 Boss',
       'Boss 完全免疫伤害且无法被任何方式移除（含 /kill 与其它模组手段）',
@@ -124,7 +124,7 @@ export const projectsData = {
     tags: ['C++', 'HarmonyOS', 'Minecraft'],
     gradient: 'from-orange-500/20 to-red-500/20',
     stars: 3,
-    html_url: 'https://github.com/ZHCOOL520/HarmonyOS-McCraftLaucher',
+    html_url: 'https://github.com/BOMODCN/HarmonyOS-McCraftLaucher',
     features: [
       '原生鸿蒙 NEXT 游戏启动体验',
       '横竖屏自适应布局',
@@ -141,7 +141,7 @@ export const projectsData = {
       { name: 'DevEco Studio', desc: '鸿蒙 IDE' },
       { name: 'HarmonyOS SDK API 12+', desc: '系统接口' },
     ],
-    readmeSummary: '基于 HarmonyOS NEXT 开发的 Minecraft 启动器。采用原生 C++ + ArkTS 混合架构，支持多版本游戏管理、Material Design UI、横竖屏自适应。使用 DevEco Studio 开发，目标 SDK API 12+。MIT 开源协议。作者 ZHCOOL520，B站：space.bilibili.com/1414910921。',
+    readmeSummary: '基于 HarmonyOS NEXT 开发的 Minecraft 启动器。采用原生 C++ + ArkTS 混合架构，支持多版本游戏管理、Material Design UI、横竖屏自适应。使用 DevEco Studio 开发，目标 SDK API 12+。MIT 开源协议。作者 BOMOD，B站：space.bilibili.com/1414910921。',
   },
 
   'harmonyos-autocall': {
@@ -153,7 +153,7 @@ export const projectsData = {
     tags: ['TypeScript', 'HarmonyOS', 'MIT'],
     gradient: 'from-blue-500/20 to-cyan-500/20',
     stars: 1,
-    html_url: 'https://github.com/ZHCOOL520/HarmonyOS-AUTOcall',
+    html_url: 'https://github.com/BOMODCN/HarmonyOS-AUTOcall',
     features: [
       '批量拨号（call.makeCall API）',
       '通话状态监听（observer 模块）',
@@ -184,7 +184,7 @@ export const projectsData = {
     tags: ['HTML', 'JavaScript', 'Tailwind CSS'],
     gradient: 'from-teal-500/20 to-green-500/20',
     stars: 1,
-    html_url: 'https://github.com/ZHCOOL520/2019-card',
+    html_url: 'https://github.com/BOMODCN/2019-card',
     demo_url: '/2019-card',
     features: [
       '健康码高度还原真实样式，大时间显示 + 二维码 + 核酸检测 + 状态标签',
@@ -254,7 +254,7 @@ export const projectsData = {
     tags: ['Java', 'Minecraft', 'Forge', 'Fork'],
     gradient: 'from-rose-500/20 to-pink-500/20',
     stars: 1,
-    html_url: 'https://github.com/ZHCOOL520/LoliPickaxe',
+    html_url: 'https://github.com/BOMODCN/LoliPickaxe',
     forkOf: { name: 'IslenautsGK/LoliPickaxe', url: 'https://github.com/IslenautsGK/LoliPickaxe' },
     features: [
       '核心工具「氪金萝莉」：无敌、范围挖掘、范围攻击、储藏室',
@@ -271,6 +271,6 @@ export const projectsData = {
       { name: 'Gradle 8.1.1', desc: '已用 wrapper 锁定版本' },
       { name: 'GPL-3.0-only', desc: '继承上游许可证' },
     ],
-    readmeSummary: 'LoliPickaxe 从 Minecraft 1.12.2 Forge 到 1.20.1 + Forge 47+ 的移植版本，mod 版本 1.0.1，mod id 为 lolipickaxe。核心物品「氪金萝莉」拥有无敌、范围挖掘、范围攻击、储藏室等能力，前置「普通萝莉」可逐项升级；14 种升级材料用 damage 值承载等级。原作者 Is_GK（1.12.2 版本，mod 版本 1.2.16f），1.20.1 移植由 ZHCOOL520 完成，两套版本号各自独立编号。原始项目与本移植版均以 GPL-3.0 发布，JEI 为可选前置。',
+    readmeSummary: 'LoliPickaxe 从 Minecraft 1.12.2 Forge 到 1.20.1 + Forge 47+ 的移植版本，mod 版本 1.0.1，mod id 为 lolipickaxe。核心物品「氪金萝莉」拥有无敌、范围挖掘、范围攻击、储藏室等能力，前置「普通萝莉」可逐项升级；14 种升级材料用 damage 值承载等级。原作者 Is_GK（1.12.2 版本，mod 版本 1.2.16f），1.20.1 移植由 BOMOD 完成，两套版本号各自独立编号。原始项目与本移植版均以 GPL-3.0 发布，JEI 为可选前置。',
   },
 };

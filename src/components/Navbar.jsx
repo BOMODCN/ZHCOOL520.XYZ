@@ -163,7 +163,7 @@ export default function Navbar() {
             <button onClick={() => navigate('/tz-resources')} className="px-4 py-2 rounded-xl text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:bg-white/50 dark:hover:bg-white/5 transition-all">资源</button>
           </div>
         ) : (
-          <button onClick={() => scrollTo('#hero')} className="text-xl font-bold font-mono gradient-text tracking-tight">ZHCOOL520</button>
+          <button onClick={() => scrollTo('#hero')} className="text-xl font-bold font-mono gradient-text tracking-tight">BOMOD</button>
         )}
 
         <div className="hidden md:flex items-center gap-2">

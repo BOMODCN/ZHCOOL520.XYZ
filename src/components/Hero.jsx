@@ -39,7 +39,7 @@ export default function Hero() {
         <h1 className="hero-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-6 leading-tight">
           <span className="text-neutral-800 dark:text-neutral-100">你好，我是</span>
           <br />
-          <span className="gradient-text">ZHCOOL520</span>
+          <span className="gradient-text">BOMOD</span>
         </h1>
 
         <div className="hero-avatar-container mb-8">
@@ -50,7 +50,7 @@ export default function Hero() {
           >
             <div className="absolute -inset-2 rounded-full bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-400 blur-lg opacity-50 group-hover:opacity-80 group-hover:scale-110 transition-all duration-500" />
             <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full p-1.5 bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-400 group-hover:scale-105 transition-all duration-500 cursor-pointer shadow-xl">
-              <img src="/images/fox.webp" alt="ZHCOOL520" decoding="async" className="w-full h-full rounded-full object-cover border-2 border-white dark:border-neutral-800" />
+              <img src="/images/fox.webp" alt="BOMOD" decoding="async" className="w-full h-full rounded-full object-cover border-2 border-white dark:border-neutral-800" />
             </div>
           </a>
         </div>
@@ -70,7 +70,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-social flex items-center justify-center gap-4 sm:gap-5">
-          <a href="https://github.com/ZHCOOL520" target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl liquid-glass-light text-neutral-500 hover:text-indigo-500 hover:bg-indigo-500/10 transition-all duration-300 hover:scale-110">
+          <a href="https://github.com/BOMODCN" target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl liquid-glass-light text-neutral-500 hover:text-indigo-500 hover:bg-indigo-500/10 transition-all duration-300 hover:scale-110">
             <FiGithub size={22} />
           </a>
           <a href="https://space.bilibili.com/1414910921" target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl liquid-glass-light text-neutral-500 hover:text-pink-500 hover:bg-pink-500/10 transition-all duration-300 hover:scale-110">

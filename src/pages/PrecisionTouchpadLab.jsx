@@ -28,7 +28,7 @@ export default function PrecisionTouchpadLab() {
   return (
     <div className="min-h-screen page-backdrop">
       <Helmet>
-        <title>Precision Touchpad Lab · Windows 触控板素质测试台 | ZHCOOL520</title>
+        <title>Precision Touchpad Lab · Windows 触控板素质测试台 | BOMOD</title>
         <meta name="description" content="Windows 触控板素质测试台：检查是否为精准触控板，测试捏合、旋转、压力与轨迹，六维加权评分并对标 MacBook Pro。纯前端，数据不离开本机。" />
         <link rel="canonical" href="https://zhcool520.xyz/precision-touchpad-lab" />
         <meta property="og:title" content="Precision Touchpad Lab · Windows 触控板素质测试台" />

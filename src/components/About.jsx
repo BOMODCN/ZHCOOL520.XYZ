@@ -62,7 +62,7 @@ export default function About() {
               <div className="about-ring absolute -inset-6 rounded-full border border-indigo-500/10" />
               <div className="about-ring absolute -inset-3 rounded-full border border-violet-500/8" />
               <div className="about-avatar w-64 h-64 sm:w-80 sm:h-80 rounded-full glass-effect flex items-center justify-center shadow-xl transition-all duration-500 hover:-translate-y-3 hover:scale-[1.05] hover:shadow-2xl hover:shadow-indigo-500/15 cursor-default overflow-hidden p-2">
-                <img src="/images/fox.webp" alt="ZHCOOL520" className="w-full h-full rounded-full object-cover" />
+                <img src="/images/fox.webp" alt="BOMOD" className="w-full h-full rounded-full object-cover" />
               </div>
             </div>
           </div>

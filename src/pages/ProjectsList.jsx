@@ -97,7 +97,7 @@ export default function ProjectsList() {
 
         <div className="mt-16 p-6 glass-card rounded-2xl text-center">
           <p className="text-neutral-500 dark:text-neutral-400 mb-4">更多项目持续更新中</p>
-          <a href="https://github.com/ZHCOOL520" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-indigo-500 hover:text-indigo-600 font-medium transition-colors">
+          <a href="https://github.com/BOMODCN" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-indigo-500 hover:text-indigo-600 font-medium transition-colors">
             <FiGithub size={18} /> 在 GitHub 上查看全部仓库 <FiArrowRight size={14} />
           </a>
         </div>

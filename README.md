@@ -4,7 +4,7 @@
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Language](https://img.shields.io/badge/language-React%2FTypeScript-blue)
-![GitHub stars](https://img.shields.io/github/stars/ZHCOOL520/ZHCOOL520.XYZ?style=social)
+![GitHub stars](https://img.shields.io/github/stars/BOMODCN/ZHCOOL520.XYZ?style=social)
 
 ---
 
@@ -156,7 +156,7 @@ npm run build
 ## 链接
 
 - 网站：[https://zhcool520.xyz](https://zhcool520.xyz)
-- GitHub：[https://github.com/ZHCOOL520/ZHCOOL520.XYZ](https://github.com/ZHCOOL520/ZHCOOL520.XYZ)
+- GitHub：[https://github.com/BOMODCN/ZHCOOL520.XYZ](https://github.com/BOMODCN/ZHCOOL520.XYZ)
 
 ---
 
@@ -167,3 +167,14 @@ npm run build
 *本文档由 AI 生成*
 
 </div>
+
+---
+
+## 作者与项目地址
+
+| 项目 | 说明 |
+| --- | --- |
+| 原作者账号 | **ZHCOOL520**（BOMOD 使用过的旧 GitHub 用户名，现已不指向本项目） |
+| 原项目地址 | <https://github.com/ZHCOOL520/ZHCOOL520.XYZ>（旧用户名已失效，链接可能打不开） |
+| 现作者 | **BOMOD** — <https://github.com/BOMODCN> |
+| 现项目地址 | <https://github.com/BOMODCN/ZHCOOL520.XYZ> |

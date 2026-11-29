@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import BackLink from '../components/shared/BackLink.jsx';
 import { FiGithub, FiSmartphone, FiDroplet, FiClock, FiDownload, FiSave, FiLayout } from 'react-icons/fi';
 
-const GITHUB_URL = 'https://github.com/ZHCOOL520/2019-card';
+const GITHUB_URL = 'https://github.com/BOMODCN/2019-card';
 
 const features = [
   { icon: FiLayout, label: '健康码 / 行程卡双模式切换' },
@@ -17,7 +17,7 @@ export default function Tz2019Card() {
   return (
     <div className="min-h-screen page-backdrop">
       <Helmet>
-        <title>健康码 & 行程卡 - 纪念版 | ZHCOOL520</title>
+        <title>健康码 & 行程卡 - 纪念版 | BOMOD</title>
         <meta name="description" content="疫情时代的纪念，纯前端健康码/行程卡生成器，仅供纪念和娱乐用途。" />
         <link rel="canonical" href="https://zhcool520.xyz/2019-card" />
         <meta property="og:title" content="健康码 & 行程卡 - 纪念版" />

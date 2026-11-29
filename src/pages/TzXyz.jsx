@@ -206,7 +206,7 @@ export default function TzXyz() {
 
   useGSAP(() => {
     document.title = '天真SkyerNovie的个人主页';
-    return () => { document.title = 'ZHCOOL520 - Personal Site'; };
+    return () => { document.title = 'BOMOD - Personal Site'; };
   }, { scope: pageRef });
 
   useGSAP(() => {
