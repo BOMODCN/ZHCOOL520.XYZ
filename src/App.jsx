@@ -75,13 +75,13 @@ function HomePage() {
       <MigrationNotice
         title="本站确已开始迁移"
         subtitle="请前往新域名继续访问"
-        domain="https://www.zhcool.xyz"
-        domainText="www.zhcool.xyz"
+        domain="https://bomod.cn"
+        domainText="bomod.cn"
         description={
           <>
             <span className="font-bold text-neutral-800 dark:text-neutral-100">本站确实正在进行站点迁移</span>，预计将于
             <span className="font-bold text-indigo-500 dark:text-indigo-400"> 2027 年左右关站</span>。网站内容已整体迁移至新域名
-            <span className="font-bold"> www.zhcool.xyz</span>，并已完成 ICP 备案、启用 HTTPS 加密访问。
+            <span className="font-bold"> bomod.cn</span>，并已完成 ICP 备案、启用 HTTPS 加密访问。
           </>
         }
       />
