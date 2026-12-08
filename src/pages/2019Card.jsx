@@ -19,10 +19,10 @@ export default function Tz2019Card() {
       <Helmet>
         <title>健康码 & 行程卡 - 纪念版 | BOMOD</title>
         <meta name="description" content="疫情时代的纪念，纯前端健康码/行程卡生成器，仅供纪念和娱乐用途。" />
-        <link rel="canonical" href="https://zhcool520.xyz/2019-card" />
+        <link rel="canonical" href="https://bomod.cn/2019-card" />
         <meta property="og:title" content="健康码 & 行程卡 - 纪念版" />
         <meta property="og:description" content="疫情时代的纪念，纯前端健康码/行程卡生成器" />
-        <meta property="og:url" content="https://zhcool520.xyz/2019-card" />
+        <meta property="og:url" content="https://bomod.cn/2019-card" />
       </Helmet>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-20 pb-12">

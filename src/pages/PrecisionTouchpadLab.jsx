@@ -30,10 +30,10 @@ export default function PrecisionTouchpadLab() {
       <Helmet>
         <title>Precision Touchpad Lab · Windows 触控板素质测试台 | BOMOD</title>
         <meta name="description" content="Windows 触控板素质测试台：检查是否为精准触控板，测试捏合、旋转、压力与轨迹，六维加权评分并对标 MacBook Pro。纯前端，数据不离开本机。" />
-        <link rel="canonical" href="https://zhcool520.xyz/precision-touchpad-lab" />
+        <link rel="canonical" href="https://bomod.cn/precision-touchpad-lab" />
         <meta property="og:title" content="Precision Touchpad Lab · Windows 触控板素质测试台" />
         <meta property="og:description" content="双指捏合 / 旋转 / 压力 / 轨迹检测，六维加权评分并对标 MacBook Pro 触控板。" />
-        <meta property="og:url" content="https://zhcool520.xyz/precision-touchpad-lab" />
+        <meta property="og:url" content="https://bomod.cn/precision-touchpad-lab" />
       </Helmet>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-20 pb-12">

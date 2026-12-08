@@ -133,7 +133,7 @@ npm run preview
 
 本项目已配置 GitHub Actions 自动部署，推送代码到 `main` 分支后会自动构建并部署到 GitHub Pages。
 
-访问地址：https://zhcool520.xyz
+访问地址：https://bomod.cn
 
 ### 自定义部署
 
@@ -155,7 +155,7 @@ npm run build
 
 ## 链接
 
-- 网站：[https://zhcool520.xyz](https://zhcool520.xyz)
+- 网站：[https://bomod.cn](https://bomod.cn)
 - GitHub：[https://github.com/BOMODCN/ZHCOOL520.XYZ](https://github.com/BOMODCN/ZHCOOL520.XYZ)
 
 ---

@@ -317,11 +317,11 @@ export default function TzXyz() {
       <Helmet>
         <title>天真SkyerNovie - Minecraft 游戏主播主页</title>
         <meta name="description" content="天真SkyerNovie 的个人主页 - Minecraft 游戏视频创作者，整合包推荐，粉丝社区互动。" />
-        <link rel="canonical" href="https://zhcool520.xyz/tz" />
+        <link rel="canonical" href="https://bomod.cn/tz" />
         <meta property="og:title" content="天真SkyerNovie - Minecraft 游戏主播" />
         <meta property="og:description" content="Minecraft 游戏视频创作者，整合包推荐，粉丝社区互动" />
-        <meta property="og:url" content="https://zhcool520.xyz/tz" />
-        <meta property="og:image" content="https://zhcool520.xyz/images/avatar.webp" />
+        <meta property="og:url" content="https://bomod.cn/tz" />
+        <meta property="og:image" content="https://bomod.cn/images/avatar.webp" />
         <meta name="twitter:title" content="天真SkyerNovie - Minecraft 游戏主播" />
         <meta name="twitter:description" content="Minecraft 游戏视频创作者，整合包推荐，粉丝社区互动" />
       </Helmet>
